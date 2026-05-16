@@ -44,10 +44,6 @@ Production Build
 npm run build        # outputs to dist/
 npm run preview      # serve dist/ locally
 
-Deployment Options
-•	Vercel (recommended) — import the GitHub repo at vercel.com; Vite is auto-detected.
-•	Netlify — drag-and-drop the dist/ folder onto netlify.com/drop, or link via GitHub.
-•	GitHub Pages — set base: '/hero-coffee/' in vite.config.js, then push dist/ to the gh-pages branch.
 
 4.  Project Structure
 hero-coffee/
